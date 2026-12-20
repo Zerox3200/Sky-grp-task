@@ -47,9 +47,9 @@
   "main": "dist/index.js",
   "scripts": {
     "predev": "tsx scripts/kill-port.ts",
-    "dev": "node init && tsx watch index.ts",
-    "build": "node init && tsc -p tsconfig.build.json",
-    "start": "node init && node dist/index.js",
+    "dev": "tsx watch index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
     "typecheck": "tsc --noEmit",
     "db:migrate": "tsx DB/migrate.ts",
     "db:migrate:undo": "tsx DB/migrate.ts --undo",
